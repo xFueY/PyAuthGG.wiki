@@ -117,16 +117,8 @@ App.ForgotPassword("xFueY")
 ```
 
 Returns:
-Success
 ```json
 
-```
-Failed
-```json
-{
-   "result":"failed",
-   "info":"Try again in 15 minutes"
-}
 ```
 
 ***
@@ -143,16 +135,9 @@ App.ChangePassword("xFueY", "MyPassword", "MyNewPassword")
 ```
 
 Returns:
-Success
 ```json
 {
    "result":"success"
-}
-```
-Invalid Details
-```json
-{
-   "result":"invalid_details"
 }
 ```
 ***
@@ -173,5 +158,3 @@ Returns:
    "result":"success"
 }
 ```
-
-***
