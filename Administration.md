@@ -10,7 +10,7 @@ Admin = PyAuthGG.Administration("API KEY")
 
 ***
 
-## FetcUser()
+## FetchUser()
 
 Arguments:
 * Username
