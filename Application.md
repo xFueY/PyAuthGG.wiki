@@ -117,9 +117,11 @@ App.ForgotPassword("xFueY")
 ```
 
 Returns:
+Success
 ```json
 
 ```
+Failed
 ```json
 {
    "result":"failed",
@@ -141,11 +143,13 @@ App.ChangePassword("xFueY", "MyPassword", "MyNewPassword")
 ```
 
 Returns:
+Success
 ```json
 {
    "result":"success"
 }
 ```
+Invalid Details
 ```json
 {
    "result":"invalid_details"
