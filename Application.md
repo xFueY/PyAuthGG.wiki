@@ -120,5 +120,54 @@ Returns:
 ```json
 
 ```
+```json
+{
+   "result":"failed",
+   "info":"Try again in 15 minutes"
+}
+```
+
+***
+
+## ChangePassword()
+
+Arguments:
+* Username
+* Password
+* NewPassword
+
+```python
+App.ChangePassword("xFueY", "MyPassword", "MyNewPassword")
+```
+
+Returns:
+```json
+{
+   "result":"success"
+}
+```
+```json
+{
+   "result":"invalid_details"
+}
+```
+***
+
+## Log()
+
+Arguments:
+* Username
+* Action
+
+```python
+App.Log("xFueY", "Logged In")
+```
+
+Returns:
+```json
+{
+   "result":"success"
+}
+```
 
 ***
