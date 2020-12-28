@@ -35,3 +35,90 @@ Returns:
 ```
 
 ***
+
+## Login()
+
+Arguments:
+* Username
+* Password
+
+```python
+App.Login("xFueY", "MyPassword")
+```
+
+Returns:
+```json
+{
+   "result":"success",
+   "id":"12345",
+   "username":"xFueY",
+   "hwid":"XXXXXXXX-XXX-XXXX-XXXX-XXXXXXXXXXXXXX",
+   "email":"xFueY",
+   "uservar":"testing",
+   "rank":"0",
+   "ip":"1.1.1.1",
+   "expiry":"2294-03-29 15:30:41",
+   "variables":{
+      
+   }
+}
+```
+
+***
+
+## Register()
+
+Arguments:
+* License
+* Username
+* Email
+* Password
+
+```python
+App.Register("XXXXX-XXXXX-XXXXX-XXXXX-XXXXX", "xFueY", "xFueY@example.com", "MyPassword")
+```
+
+Returns:
+```json
+{
+   "result":"success"
+}
+```
+
+***
+
+## Extend()
+
+Arguments:
+* License
+* Username
+* Password
+
+```python
+App.Extend("XXXXX-XXXXX-XXXXX-XXXXX-XXXXX", "xFueY", "MyPassword")
+```
+
+Returns:
+```json
+{
+   "result":"success"
+}
+```
+
+***
+
+## ForgotPassword()
+
+Arguments:
+* Username
+
+```python
+App.ForgotPassword("xFueY")
+```
+
+Returns:
+```json
+
+```
+
+***
