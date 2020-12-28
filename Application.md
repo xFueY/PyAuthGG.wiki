@@ -1,4 +1,5 @@
 # Application Documentation
+For more possible API responses, check out [Auth.GGs' API Documentation](https://setup.auth.gg/api/application-information)
 
 ## Setting it up
 ```python
