@@ -301,7 +301,7 @@ Arguments:
 * Format - Integer
 * Prefix - String | Pass Empty String For Non Prefix Formats
 
-Available Formats:
+Available Formats:<br>
 ![Formats](https://i.imgur.com/MY1lYZo.png)
 
 ```python
