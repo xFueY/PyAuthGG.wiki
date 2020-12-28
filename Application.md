@@ -119,7 +119,9 @@ App.ForgotPassword("xFueY")
 
 Returns:
 ```json
-
+{
+"result":"success"
+}
 ```
 
 ***
