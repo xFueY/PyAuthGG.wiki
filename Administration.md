@@ -295,11 +295,11 @@ Returns:
 ## GenerateLicense()
 
 Arguments:
-* Amount - Integer
-* Days - Integer
-* Level - Integer
-* Format - Integer
-* Prefix - String | Pass Empty String For Non Prefix Formats
+* Amount
+* Days
+* Level
+* Format
+* Prefix | Pass Empty String For Non Prefix Formats
 
 Available Formats:<br>
 ![Formats](https://i.imgur.com/MY1lYZo.png)
